@@ -15,6 +15,9 @@ stability, detect statistical drift and investigate
 prediction-related financial exposure.
 
 ---
+![AutoValue Monitor Dashboard](docs/screenshots/overview.png)
+
+---
 
 ## Project Overview
 
@@ -174,17 +177,64 @@ general production detection rates.
 
 ## Interactive Dashboard
 
-The dashboard provides eight analytical workspaces:
+AutoValue Monitor provides eight interactive analytical
+workspaces designed for Data Science and Risk Management teams.
 
-1. Executive Overview
-2. Model Performance
-3. Data Drift
-4. Prediction Drift
-5. Business Risk
-6. Geographical Analysis
-7. Stress Testing
-8. Model Information
+### Executive Overview
 
+Monitor model health, key performance indicators,
+monthly degradation and critical alerts.
+
+![Executive Overview](docs/screenshots/overview.png)
+
+### Model Performance
+
+Compare machine learning models, evaluate temporal
+performance and investigate manufacturer-level errors.
+
+![Model Performance](docs/screenshots/performance.png)
+
+### Data Drift Detection
+
+Monitor 15 input features using Population Stability
+Index and Kolmogorov-Smirnov statistics.
+
+![Data Drift](docs/screenshots/data-drift.png)
+
+### Prediction & Target Drift
+
+Investigate changes in predicted and observed
+automotive resale price distributions.
+
+![Prediction Drift](docs/screenshots/prediction-drift.png)
+
+### Business Risk Analytics
+
+Analyse prediction bias, WAPE, gross overestimation,
+underestimation and invalid predictions.
+
+![Business Risk](docs/screenshots/business-risk.png)
+
+### Geographical Impact Analysis
+
+Explore spatial performance variations and decompose
+model degradation into composition and within-group effects.
+
+![Geographical Analysis](docs/screenshots/geographical.png)
+
+### Controlled Stress Testing
+
+Evaluate monitoring robustness through synthetic
+drift scenarios and controlled experiments.
+
+![Stress Testing](docs/screenshots/stress-testing.png)
+
+### Model Information
+
+Explore model architecture, feature importance,
+methodology and technical limitations.
+
+![Model Information](docs/screenshots/model-information.png)
 ## Technology Stack
 
 | Domain | Technologies |
@@ -362,3 +412,5 @@ MLOps and Geospatial Analytics.
 Independent educational and professional portfolio project.
 Not affiliated with an automotive manufacturer or
 financial institution.
+
+[![CI](https://github.com/SAmal24/autovalue-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/SAmal24/autovalue-monitor/actions/workflows/ci.yml)
