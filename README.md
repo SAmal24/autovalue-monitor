@@ -413,4 +413,6 @@ Independent educational and professional portfolio project.
 Not affiliated with an automotive manufacturer or
 financial institution.
 
-[![CI](https://github.com/SAmal24/autovalue-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/SAmal24/autovalue-monitor/actions/workflows/ci.yml)
+
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Launch%20Dashboard-2563EB?logo=streamlit)](https://autovalue-monitor.streamlit.app)
