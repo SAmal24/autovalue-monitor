@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Datasets
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated models and reports
+models/*
+reports/*
+!models/.gitkeep
+!reports/.gitkeep
+
+# Machine learning artifacts
+*.cbm
+*.pkl
+*.joblib
+catboost_info/
+mlruns/
+
+# Development backups
+dashboard/app_v1.py
+.streamlit/config_v1.toml
+upgrade_dashboard.py
+.gitignorere
+
+# Operating systems
+.DS_Store
+Thumbs.db

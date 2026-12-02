@@ -1,0 +1,21 @@
+services:
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: autovalue-monitor:1.0.0
+
+    container_name: autovalue-monitor
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    volumes:
+      - ./reports:/app/reports:ro
+      - ./data/processed/monitoring_predictions.csv:/app/data/processed/monitoring_predictions.csv:ro
+
+    restart: unless-stopped
+
+    environment:
+      PYTHONUNBUFFERED: "1"

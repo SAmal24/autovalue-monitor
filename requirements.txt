@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+plotly
+jupyterlab
+ipykernel
+pytest
+catboost
+streamlit
+pytest-cov
+jinja2
